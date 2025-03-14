@@ -39,17 +39,17 @@ const cli = meow(
       commitsPerDay: {
         type: "string",
         alias: "c",
-        default: "0,4"
+        default: "0,7"
       },
       frequency: {
         type: "number",
         alias: "f",
-        default: 80
+        default: 30
       },
       distribution: {
         type: "string",
         alias: "d",
-        default: "uniform"
+        default: "workHours"
       },
       preview: {
         type: "boolean",

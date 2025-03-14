@@ -51,19 +51,19 @@ module.exports = function({
 
     const historyFolder = "my-history";
 
-    // Remove git history folder in case if it already exists.
-    if (existsSync(`./${historyFolder}`)) {
-      await execAsync(
-        `${
-          process.platform === "win32" ? "rmdir /s /q" : "rm -rf"
-        } ${historyFolder}`
-      );
-    }
-
-    // Create git history folder.
-    await execAsync(`mkdir ${historyFolder}`);
-    process.chdir(historyFolder);
-    await execAsync(`git init`);
+    //    // Remove git history folder in case if it already exists.
+    //    if (existsSync(`./${historyFolder}`)) {
+    //      await execAsync(
+    //        `${
+    //          process.platform === "win32" ? "rmdir /s /q" : "rm -rf"
+    //        } ${historyFolder}`
+    //      );
+    //    }
+    //
+    //    // Create git history folder.
+    //    await execAsync(`mkdir ${historyFolder}`);
+    //    process.chdir(historyFolder);
+    //    await execAsync(`git init`);
 
     // Create commits.
     for (const date of commitDateList) {
