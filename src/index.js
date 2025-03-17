@@ -76,6 +76,7 @@ module.exports = function({
       spinner.text = `Generating your Github activity... (${dateFormatted})\n`;
 
       await execAsync(`echo "${date}" > foo.txt`);
+      console.log(date);
       await execAsync(`git add .`);
       await execAsync(`git commit --quiet --date "${date}" -m "fake commit"`);
     }
