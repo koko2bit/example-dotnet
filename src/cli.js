@@ -30,11 +30,13 @@ const cli = meow(
     flags: {
       startDate: {
         type: "string",
-        alias: "s"
+        alias: "s",
+        default: "2017/02/05"
       },
       endDate: {
         type: "string",
-        alias: "e"
+        alias: "e",
+        default: "2019/08/12"
       },
       commitsPerDay: {
         type: "string",

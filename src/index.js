@@ -62,7 +62,7 @@ module.exports = function({
     //
     //    // Create git history folder.
     //    await execAsync(`mkdir ${historyFolder}`);
-    //    process.chdir(historyFolder);
+    process.chdir(historyFolder);
     //    await execAsync(`git init`);
 
     // Create commits.
